@@ -1,0 +1,15 @@
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Página, estilos y scripts: el navegador siempre pregunta si hay versión nueva
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # Fotos y video: se guardan 7 días. Al cambiar una foto, usa un nombre nuevo
+  <FilesMatch "\.(jpg|jpeg|png|webp|svg|mp4)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Más Carbón, tacos de asada en Acolman</title>
+<!-- Quitar la línea siguiente el día del lanzamiento: mantiene el sitio fuera de Google -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Carne asada al carbón en un jardín familiar en Acolman, cerca de las Pirámides de Teotihuacán. Mira el menú y aparta tu mesa por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="El Más Carbón, tacos de asada en Acolman">
+<meta property="og:description" content="Carne asada al carbón en un jardín familiar en Acolman, cerca de las Pirámides de Teotihuacán. Mira el menú y aparta tu mesa por WhatsApp.">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Oswald:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "El Más Carbón", "description": "Carne asada al carbón en un jardín familiar en Acolman, cerca de las Pirámides de Teotihuacán.", "servesCuisine": "Mexicana", "telephone": "+52 55 1298 6237", "address": {"@type": "PostalAddress", "streetAddress": "Calle 5 de Febrero 14, Col. Centro", "addressLocality": "Acolman", "addressRegion": "Estado de México", "postalCode": "55870", "addressCountry": "MX"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "10:00", "closes": "19:00"}, "acceptsReservations": true}</script>
+</head>
+<body>
+<div id="principal">
+<header class="emc-top">
+<nav class="emc-links" aria-label="Principal" style="display: flex; gap: 36px; font-size: 16px; font-weight: 500">
+<a href="#jardin" style="padding: 12px 0">El jardín</a>
+<a href="#menu" style="padding: 12px 0">Menú</a>
+<a href="#fotos" style="padding: 12px 0">Fotos</a>
+<a href="#llegar" style="padding: 12px 0">Cómo llegar</a>
+</nav>
+<a class="top-logo" href="#inicio"><img src="img/logo.svg" alt="El Más Carbón, inicio"></a>
+<button type="button" class="b" data-apartar>Apartar mesa</button>
+</header>
+
+<section id="inicio">
+<div class="stage" id="stage">
+<div class="media"><video id="pelicula" poster="img/portada-video.jpg" muted loop playsinline preload="auto" aria-label="De la brasa al taco: carne al carbón, salsa martajada en molcajete y un taco recién armado"><source src="video/portada-cel.mp4" type="video/mp4" media="(max-width: 760px)"><source src="video/portada.mp4" type="video/mp4"></video></div>
+<h1><span>El domingo no se corre,</span> <span>se comparte.</span></h1>
+<div class="intro-logo" id="intro" aria-hidden="true"><i></i><img src="img/logo.svg" alt=""></div>
+</div>
+<div class="intro">
+<p>Carne marinada en casa, salsa martajada en molcajete y un jardín con sombra para quedarse a gusto, cerca de las Pirámides de Teotihuacán.</p>
+<div><strong>Sábado y domingo, de 10 a.m. a 7 p.m.</strong>
+<span><button type="button" class="b" data-apartar>Apartar mesa</button><a href="#menu">Ver el menú</a></span></div>
+</div>
+</section>
+
+<div id="jardin"><section id="jardin-s" style="background: #3E5641; color: #F5E8CE; padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: clamp(40px, 6vw, 96px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="width: 168px; height: 168px; border-radius: 50%; background: #F5E8CE; display: flex; align-items: center; justify-content: center">
+<img src="img/i-pata.png" alt="Pata de elefante, la planta insignia del jardín" style="height: 138px; width: auto">
+</div>
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(38px, 4.8vw, 68px); line-height: 1.1; text-transform: uppercase; text-wrap: balance">Aquí la brasa espera a los tuyos</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 32em; text-wrap: pretty">Ocho patas de elefante dan sombra a nuestro jardín. La mamá de Juan Carlos las plantó cuando eran pequeñas y la familia las trajo hasta aquí. Hoy, debajo de ellas, se sientan los tuyos.</p>
+</div>
+<img id="pata" src="img/ia-pata.jpg" alt="Pata de elefante a contraluz" style="width: 100%; aspect-ratio: 4 / 5; max-height: 580px; object-fit: cover; object-position: 50% 60%; display: block">
+</div>
+</section>
+
+<section id="tarde" aria-label="Así pasa la tarde"><div class="escena"><canvas id="fuego" aria-hidden="true"></canvas>
+<div class="acto" style="background: #F5E8CE; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<div class="acto-t" style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 8.4vw, 124px); line-height: 1.02; text-transform: uppercase">Llegas</h2>
+<p style="margin: 0; font-size: 21px; max-width: 25em; text-wrap: pretty">Antes de pedir, la salsa recién martajada ya está en tu mesa, con sus cebollitas asadas.</p>
+</div>
+<img src="img/salsa.jpg" alt="Salsa martajada a mano en molcajete de piedra" style="width: 100%; max-width: 600px; aspect-ratio: 4 / 3; object-fit: cover; display: block; justify-self: end">
+</div>
+</div>
+<div class="acto" style="background: #F86D1B; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start">
+<img src="img/costillas.jpg" alt="Costilla dorándose sobre la parrilla" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block">
+<img src="img/parrilla-jardin.jpg" alt="Costilla y arrachera sobre la parrilla del jardín" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; margin-top: 56px">
+</div>
+<div class="acto-t" style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 8.4vw, 124px); line-height: 1.02; text-transform: uppercase">Al centro</h2>
+<p style="margin: 0; font-size: 21px; max-width: 25em; text-wrap: pretty">Carne sellada al carbón, chorizo verde y habanero, nopales y tortillas. Todo llega junto, para que cada quien arme el suyo.</p>
+</div>
+</div>
+</div>
+<div class="acto" style="background: #16110D; color: #F5E8CE; padding: clamp(48px, 5vw, 72px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<div class="acto-t" style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(52px, 8.4vw, 124px); line-height: 1.02; text-transform: uppercase">Te quedas</h2>
+<p style="margin: 0; font-size: 21px; max-width: 25em; text-wrap: pretty">El café de olla se calienta en las últimas brasas. Aquí nadie te apura el plato.</p>
+<p style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 28px">Café de olla, $25</p>
+</div>
+<img src="img/ia-cafe.jpg" alt="Dos jarritos de barro con café de olla junto a las brasas" style="width: 100%; max-width: 600px; aspect-ratio: 4 / 3; object-fit: cover; display: block; justify-self: end">
+</div>
+</div>
+</div></section>
+</div>
+
+<section id="destacados" style="padding: clamp(56px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; margin-bottom: 36px">
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(42px, 6vw, 84px); line-height: 1.06; text-transform: uppercase">Del carbón a tu mesa</h2>
+<a href="#menu" style="background: #16110D; color: #F5E8CE; font-size: 19px; font-weight: 700; padding: 18px 30px">Ver menú completo</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px 28px">
+<a href="#menu" style="display: block; text-decoration: none">
+<img src="img/tacos.jpg" alt="Tres tacos de arrachera con salsa de molcajete" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="display: flex; justify-content: space-between; align-items: start; gap: 16px; padding-top: 16px">
+<span><strong style="display: block; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.15; text-transform: uppercase">Tacos</strong><span style="font-size: 18px">Desde</span></span>
+<span style="font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; white-space: nowrap">$35</span>
+</span>
+</a>
+<a href="#menu" style="display: block; text-decoration: none">
+<img src="img/molcajete-carnes.jpg" alt="Molcajete con arrachera, chorizo, nopales, cebollitas y queso asado" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="display: flex; justify-content: space-between; align-items: start; gap: 16px; padding-top: 16px">
+<span><strong style="display: block; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.15; text-transform: uppercase">Molcajete</strong><span style="font-size: 18px">Para 2 personas</span></span>
+<span style="font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; white-space: nowrap">$280</span>
+</span>
+</a>
+<a href="#menu" style="display: block; text-decoration: none">
+<img src="img/ia-parrillada.jpg" alt="Parrillada de carnes al carbón con nopales, cebollitas y salsa" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="display: flex; justify-content: space-between; align-items: start; gap: 16px; padding-top: 16px">
+<span><strong style="display: block; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.15; text-transform: uppercase">Parrillada</strong><span style="font-size: 18px">Para 4 personas</span></span>
+<span style="font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; white-space: nowrap">$480</span>
+</span>
+</a>
+<a href="#menu" style="display: block; text-decoration: none">
+<img src="img/kilo.jpg" alt="Arrachera y costilla sobre las brasas" loading="lazy" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<span style="display: flex; justify-content: space-between; align-items: start; gap: 16px; padding-top: 16px">
+<span><strong style="display: block; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.15; text-transform: uppercase">Kilo de carne</strong><span style="font-size: 18px">Para toda la mesa</span></span>
+<span style="font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: 40px; line-height: 1; white-space: nowrap">$580</span>
+</span>
+</a>
+</div>
+<p style="margin: 24px 0 0; font-size: 15px; color: #5A4A38">Imágenes ilustrativas. Precios en pesos mexicanos.</p>
+</div>
+</section>
+
+<section id="lealtix" aria-label="Pasaporte El Más Carbón, con Lealtix" style="--p:#140C0E;--d1:#E07E24;--d2:#781822;--l:#781822;--c:#F4EFE6;--a:#E07E24;--n:#F4EFE6">
+<div class="lx-cinta" aria-hidden="true"><svg width="100%" height="100%"><defs><pattern id="rombos" width="84" height="84" patternUnits="userSpaceOnUse" viewBox="0 0 100 100"><path class="ll" d="M50 0L100 50L50 100L0 50z"/><path class="l1" d="M0 -31L31 0L0 31L-31 0zM0 -23L-23 0L0 23L23 0zM100 -31L131 0L100 31L69 0zM100 -23L77 0L100 23L123 0zM0 69L31 100L0 131L-31 100zM0 77L-23 100L0 123L23 100zM100 69L131 100L100 131L69 100zM100 77L77 100L100 123L123 100z"/><path class="l2" d="M50 19L81 50L50 81L19 50zM50 27L27 50L50 73L73 50z"/><path class="lc" d="M0 -15.5L15.5 0L0 15.5L-15.5 0zM0 -8.5L-8.5 0L0 8.5L8.5 0zM100 -15.5L115.5 0L100 15.5L84.5 0zM100 -8.5L91.5 0L100 8.5L108.5 0zM0 84.5L15.5 100L0 115.5L-15.5 100zM0 91.5L-8.5 100L0 108.5L8.5 100zM100 84.5L115.5 100L100 115.5L84.5 100zM100 91.5L91.5 100L100 108.5L108.5 100zM50 34.5L65.5 50L50 65.5L34.5 50zM50 41.5L41.5 50L50 58.5L58.5 50z"/></pattern></defs><rect width="100%" height="100%" fill="url(#rombos)"/></svg></div>
+<div class="lx-c">
+<div class="lx-t"><h2>Pasaporte El Más Carbón</h2>
+<p>Guarda tu tarjeta en el celular, sin descargar ninguna app, y junta un sello en cada visita. Muy pronto.</p>
+<div class="lx-con"><span>Con tecnología de</span><svg class="lx-logo" viewBox="602 214 1360 334" role="img" aria-label="Lealtix"><path class="la" d="M768.5 214L935.5 381L768.5 548L601.5 381zM768.5 255L642.5 381L768.5 507L894.5 381z"/><path class="ln" d="M768.5 302L847.5 381L768.5 460L689.5 381zM768.5 338L725.5 381L768.5 424L811.5 381z"/><g transform="translate(970 285)"><path class="ln" fill-rule="evenodd" d="M17.0 97.5L17.0 9.5L36.5 9.5L55.9 9.5L55.9 81.4L55.9 153.4L97.5 153.4L139.2 153.4L139.2 155.2C139.2 156.2 138.4 163.3 137.3 171.1C136.3 178.8 135.4 185.3 135.4 185.4C135.4 185.5 108.8 185.6 76.2 185.6L17.0 185.6L17.0 97.5zM162.9 97.5L162.9 9.5L224.0 9.5L285.1 9.5L285.1 25.1L285.1 40.7L242.4 40.7L199.8 40.7L199.8 60.1L199.8 79.6L240.1 79.6L280.3 79.6L280.3 95.2L280.3 110.8L240.1 110.8L199.8 110.8L199.8 132.1L199.8 153.4L244.8 153.4L289.8 153.4L289.8 154.4C289.8 154.9 288.7 161.8 287.4 169.7C286.1 177.6 285.1 184.5 285.1 184.9C285.1 185.3 257.6 185.6 224.0 185.6L162.9 185.6L162.9 97.5zM303.5 184.0C304.3 181.9 328.3 112.6 345.8 61.6C353.0 40.5 360.1 20.1 361.4 16.3L363.9 9.5L387.7 9.5L411.5 9.5L417.8 27.7C427.8 56.5 471.1 179.1 473.1 184.0L473.7 185.7L453.5 185.4L433.3 185.2L428.8 172.4C426.3 165.3 423.1 156.5 421.8 152.7L419.4 145.8L386.9 145.8L354.4 145.8L350.4 157.9C348.2 164.6 345.1 173.5 343.6 177.8L340.8 185.6L321.8 185.6L302.9 185.6L303.5 184.0zM495.3 97.5L495.3 9.5L514.3 9.5L533.2 9.5L533.2 81.4L533.2 153.4L575.3 153.4L617.5 153.4L617.5 154.6C617.5 155.3 616.6 162.5 615.4 170.7L613.3 185.6L554.3 185.6L495.3 185.6L495.3 97.5zM655.2 140.4C655.1 115.5 655.0 83.0 655.0 68.2L654.9 41.2L629.1 40.9L603.3 40.7L603.3 25.1L603.3 9.5L674.3 9.5L745.3 9.5L745.3 25.1L745.3 40.7L719.3 40.7L693.2 40.7L693.2 113.2L693.2 185.6L674.3 185.6L655.4 185.6L655.2 140.4zM769.0 97.6L769.0 9.5L787.9 9.5L806.7 9.5L807.2 16.3C807.4 20.1 807.5 59.6 807.5 104.2L807.4 185.2L788.2 185.4L769.0 185.7L769.0 97.6zM929.5 158.4C911.3 129.1 893.2 101.5 890.5 98.7C889.6 97.8 885.9 92.5 882.2 87.1C869.2 67.4 833.2 11.8 832.7 10.6L832.2 9.4L854.4 9.7L876.5 9.9L893.1 37.1C902.2 52.1 910.2 65.1 910.8 66.0C911.5 67.0 916.2 73.6 921.2 80.8C926.3 88.1 931.4 95.3 932.5 96.9C934.6 100.0 988.9 182.7 990.1 184.6L990.7 185.6L968.6 185.6L946.4 185.6L929.5 158.4zM410.1 114.0C410.1 113.7 405.4 99.3 399.8 82.0C394.1 64.8 388.9 48.4 388.2 45.7C386.8 40.0 385.9 39.4 385.1 43.8C384.8 45.5 379.8 61.9 374.1 80.2C368.4 98.5 363.7 113.7 363.7 114.0C363.7 114.3 374.1 114.6 386.9 114.6C399.6 114.6 410.1 114.3 410.1 114.0z"/><path class="la" fill-rule="evenodd" d="M831.7 184.3C832.3 181.7 887.9 97.6 889.0 97.6C889.6 97.6 894.4 103.9 899.6 111.7L909.2 125.9L892.8 152.2C883.8 166.7 875.4 180.1 874.2 182.1L872.1 185.6L851.7 185.6L831.4 185.6L831.7 184.3zM928.8 91.7C920.9 81.2 912.0 67.6 912.2 66.3C912.4 65.5 920.2 52.4 929.5 37.2L946.6 9.5L966.8 9.5L987.0 9.5L986.5 11.0C985.5 13.4 934.2 91.6 931.9 94.1C931.5 94.5 930.1 93.4 928.8 91.7z"/></g></svg></div></div>
+<div class="lx-s"><div><img src="img/i-molcajete.png" alt="Sello de molcajete" style="width: 66%"></div><div><img src="img/i-chorizo.png" alt="Sello de chorizo" style="width: 62%"></div><div><img src="img/i-jarro.png" alt="Sello de jarro y xoconostle" style="width: 62%"></div><div><img src="img/i-pata.png" alt="Sello de pata de elefante" style="width: 56%"></div><div><img src="img/i-cafe.png" alt="Sello de café de olla" style="width: 52%"></div></div>
+</div>
+<div class="lx-sel" id="lx-sel"><p><strong id="lx-nom"></strong></p><div role="group" aria-label="Colorimetrías de Lealtix"><button type="button" data-lx="0" aria-label="Perfil 00, Rostro Premium" title="Perfil 00, Rostro Premium" aria-pressed="false" style="--p:#0A0A0A;--d1:#C87533;--d2:#C87533;--l:#D4AF37;--c:#FAF6EE;--a:#C87533;--n:#D4AF37"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--l)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="1" aria-label="Perfil 01, Fondas y cocina tradicional" title="Perfil 01, Fondas y cocina tradicional" aria-pressed="false" style="--p:#291713;--d1:#2EC4B6;--d2:#E05A3F;--l:#E05A3F;--c:#FAF4EA;--a:#2EC4B6;--n:#FAF4EA"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="2" aria-label="Perfil 02, Cafeterías de especialidad" title="Perfil 02, Cafeterías de especialidad" aria-pressed="false" style="--p:#141615;--d1:#A2DE30;--d2:#D4917C;--l:#D4917C;--c:#F6F2E7;--a:#A2DE30;--n:#F6F2E7"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="3" aria-label="Perfil 03, Pizzerías y burgers" title="Perfil 03, Pizzerías y burgers" aria-pressed="false" style="--p:#11162B;--d1:#FF3B5C;--d2:#FFD23F;--l:#FFD23F;--c:#F5F4F0;--a:#FF3B5C;--n:#F5F4F0"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="4" aria-label="Perfil 04, Panaderías" title="Perfil 04, Panaderías" aria-pressed="false" style="--p:#241623;--d1:#F59575;--d2:#F4CC7B;--l:#F4CC7B;--c:#FBF6EE;--a:#F59575;--n:#FBF6EE"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="5" aria-label="Perfil 05, Bares y cantinas" title="Perfil 05, Bares y cantinas" aria-pressed="false" style="--p:#140C0E;--d1:#E07E24;--d2:#781822;--l:#781822;--c:#F4EFE6;--a:#E07E24;--n:#F4EFE6"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="6" aria-label="Perfil 06, Alta restauración" title="Perfil 06, Alta restauración" aria-pressed="false" style="--p:#0B1F26;--d1:#C9A97D;--d2:#4A6B78;--l:#4A6B78;--c:#F7F6F2;--a:#C9A97D;--n:#F7F6F2"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button><button type="button" data-lx="7" aria-label="Perfil 07, Viral y red local" title="Perfil 07, Viral y red local" aria-pressed="false" style="--p:#0E0E12;--d1:#FF1B76;--d2:#FF6E00;--l:#FF6E00;--c:#FAF6EE;--a:#FF1B76;--n:#FAF6EE"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="var(--d1)" d="M20 2L38 20L20 38L2 20zM20 8L8 20L20 32L32 20z"/><path fill="var(--d2)" d="M20 11L29 20L20 29L11 20zM20 16L16 20L20 24L24 20z"/></svg></button></div><button type="button" id="lx-pausa">Pausar</button></div>
+</section>
+
+<section id="fotos" style="background: #16110D; color: #F5E8CE; padding: clamp(64px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div class="fotos-f" style="max-width: 1296px; margin: 0 auto">
+<h2 style="margin: 0 0 40px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(38px, 4.8vw, 68px); line-height: 1.1; text-transform: uppercase">Así se vive una tarde</h2>
+<div class="g-ctl"><button type="button" data-ir="-1" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button><button type="button" data-ir="1" aria-label="Fotos siguientes"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button><button type="button" id="g-pausa">Pausar</button></div>
+<div class="galeria">
+<img class="g-a" src="img/molcajete-carnes.jpg" alt="Molcajete con arrachera, chorizo, nopales, cebollitas y queso asado" loading="lazy">
+<img class="g-b" src="img/molcajetes.jpg" alt="Cinco molcajetes de piedra sobre una repisa, frente a un muro de ladrillo" loading="lazy">
+<img class="g-c" src="img/molcajete-tatemado.jpg" alt="Jitomates, chiles y ajos tatemados dentro del molcajete" loading="lazy">
+<img class="g-c" src="img/taco.jpg" alt="Taco de arrachera con salsa, cebolla y cilantro" loading="lazy">
+<img class="g-c" src="img/brasa.jpg" alt="Jitomates y chiles sobre la brasa encendida" loading="lazy">
+<img class="g-f" src="img/molcajete-brasa.jpg" alt="Salsa recién martajada en molcajete, junto a la brasa" loading="lazy">
+<img class="g-f" src="img/mesa.jpg" alt="Mesa compartida con carne, tortillas, nopales, cebollitas y salsas" loading="lazy">
+<img class="g-c g-sal" src="img/sal.jpg" alt="Una mano pone sal sobre la carne en la parrilla" loading="lazy">
+<img class="g-c" src="img/curado.jpg" alt="Curados de tuna en tarros de barro" loading="lazy">
+<img class="g-c g-ult" src="img/chorizos.jpg" alt="Chorizo rojo y verde sobre la parrilla" loading="lazy">
+</div>
+<p style="margin: 20px 0 0; font-size: 15px; color: #D8C8A8">Algunas imágenes son ilustrativas.</p>
+</div>
+</section>
+
+<section id="mesa">
+<div class="mesa-t"><img src="img/molcajete-tatemado.jpg" alt="" loading="lazy"><h2>¿Cuántos vienen?</h2><img src="img/ia-cafe.jpg" alt="" loading="lazy"></div>
+<p>Dinos cuántos son y qué día. Te confirmamos por WhatsApp.</p>
+<button type="button" class="b" data-apartar>Apartar mesa</button>
+<div class="evento">
+<div><h3>¿Cumpleaños, bautizo o reunión grande?</h3><p>Cuéntanos cuántos son y qué día. Te mandamos la cotización por WhatsApp.</p></div>
+<button type="button" class="b" data-apartar="evento">Cotizar evento</button>
+</div>
+</section>
+
+<section id="llegar" style="padding: clamp(64px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: clamp(40px, 6vw, 96px); align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(38px, 4.8vw, 68px); line-height: 1.1; text-transform: uppercase; text-wrap: balance">Estamos en el centro de Acolman</h2>
+<address style="font-style: normal; font-size: 21px">Calle 5 de Febrero 14, Col. Centro<br>C.P. 55870, Acolman, Estado de México</address>
+<p style="margin: 0; font-size: 21px"><strong>Horario:</strong> Sábado y domingo, de 10 a.m. a 7 p.m.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<a href="https://wa.me/525512986237" target="_blank" rel="noopener" style="order: 1; font-weight: 700; padding: 12px 0; text-decoration: underline; text-underline-offset: 6px">WhatsApp 55 1298 6237</a>
+<a href="https://www.google.com/maps/dir/?api=1&amp;destination=19.6358285%2C-98.9106206" target="_blank" rel="noopener" style="background: #16110D; color: #F5E8CE; font-weight: 700; padding: 16px 28px">Cómo llegar</a>
+</div>
+</div>
+<div id="mapa" data-punto="19.6358285,-98.9106206"><a href="https://www.google.com/maps/search/?api=1&amp;query=19.6358285%2C-98.9106206" target="_blank" rel="noopener"><svg viewBox="0 0 48 60" width="56" height="70" aria-hidden="true"><path fill="#F86D1B" d="M24 0C10.7 0 0 10.6 0 23.7 0 41 24 60 24 60s24-19 24-36.3C48 10.6 37.3 0 24 0z"/><circle cx="24" cy="23.500" r="9" fill="#16110D"/></svg><strong>5 de Febrero 14</strong><span>Ver en Google Maps</span></a></div>
+</div>
+</section>
+
+<footer style="background: #16110D; color: #F5E8CE; padding: clamp(56px, 5vw, 72px) clamp(20px, 5vw, 72px) 40px">
+<div style="max-width: 1296px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
+<img src="img/logo.svg" alt="El Más Carbón" style="width: 200px; height: auto">
+<p style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 500; font-size: clamp(24px, 2.6vw, 36px); line-height: 1.3; max-width: 22em; text-wrap: balance">Cuando el fuego es honesto y la mesa es tuya, siempre dan ganas de volver.</p>
+<div style="width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 32px; border-top: 1px solid #5A4A38; padding-top: 24px; font-size: 16px">
+<span style="padding: 11px 0">Facebook</span><span style="padding: 11px 0">Instagram</span><span style="padding: 11px 0">TikTok</span><span style="padding: 11px 0">Aviso de privacidad</span><span style="padding: 11px 0; color: #D8C8A8">Sitio por Vector Inside</span>
+</div>
+</div>
+</footer>
+<nav class="emc-bar" aria-label="Accesos rápidos" style="position: sticky; bottom: 0; background: #F5E8CE; border-top: 1px solid #16110D; font-weight: 700; text-align: center">
+<a href="#menu" style="flex: 1; padding: 16px 4px">Menú</a><button type="button" data-apartar style="flex: 1; padding: 16px 4px; background: #F86D1B; color: #16110D; border: 0; font: inherit; cursor: pointer">Apartar</button><a href="#llegar" style="flex: 1; padding: 16px 4px">Llegar</a>
+</nav>
+</div>
+<div id="menu" hidden>
+<header style="background: #16110D; color: #F5E8CE; padding: 22px clamp(20px, 5vw, 72px) clamp(28px, 3vw, 44px)">
+<div style="max-width: 1296px; margin: 0 auto">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<a href="#inicio" aria-label="Volver al inicio de El Más Carbón"><img src="img/logo.svg" alt="El Más Carbón" style="width: 112px; height: auto; display: block"></a>
+<button type="button" class="b" data-apartar>Apartar mesa</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 40px; margin-top: clamp(20px, 3vw, 40px)">
+<h1 style="margin: 0; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(76px, 13vw, 184px); line-height: 1.08; text-transform: uppercase">Menú</h1>
+<p style="margin: 0; font-size: 19px; padding-bottom: 14px">Sábado y domingo, de 10 a.m. a 7 p.m.</p>
+</div>
+</div>
+</header>
+<nav class="m-cats" aria-label="Secciones del menú">
+<div><a href="#tacos">Tacos</a><a href="#compartir">Para compartir</a><a href="#tambien">También hay</a><a href="#bebidas">Bebidas</a></div>
+</nav>
+<section id="tacos" style="padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<div><h2 style="margin: 0 0 20px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(44px, 5.8vw, 84px); line-height: 1.06; text-transform: uppercase">Tacos</h2>
+<div class="m-row"><span>Arrachera</span><b>$40</b></div>
+<div class="m-row"><span>Aguja norteña</span><b>$35</b></div>
+<div class="m-row"><span>Costilla</span><b>$35</b></div>
+<div class="m-row"><span>Cecina</span><b>$35</b></div>
+<div class="m-row"><span>Chorizo habanero</span><b>$35</b></div>
+<div class="m-row"><span>Chorizo verde</span><b>$35</b></div>
+<div class="m-row"><span>Chorizo argentino</span><b>$35</b></div>
+<div class="m-row"><span>Pechuga asada</span><b>$35</b></div>
+<div class="m-row"><span>Codorniz</span><b>$65</b></div>
+</div>
+<img src="img/cebolla.jpg" alt="Cebolla y jitomates tatemándose entre los carbones" style="width: 100%; object-fit: cover; display: block; aspect-ratio: 4 / 5; max-height: 720px">
+</div>
+</section>
+<section id="compartir" class="m-dark" style="background: #16110D; color: #F5E8CE; padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<figure class="m-comp"><img src="img/molcajete-carnes.jpg" alt="Molcajete con arrachera, chorizo, nopales, cebollitas y queso asado" loading="lazy"><img src="img/ia-parrillada.jpg" alt="Parrillada de carnes al carbón con nopales, cebollitas y salsa" loading="lazy"><figcaption>Imágenes ilustrativas. La presentación puede variar.</figcaption></figure>
+<div><h2 style="margin: 0 0 20px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(44px, 5.8vw, 84px); line-height: 1.06; text-transform: uppercase">Para compartir</h2>
+<div class="m-row"><span>Parrillada<small>Para 4 personas</small></span><b>$480</b></div>
+<div class="m-row"><span>Kilo de carne<small>Con nopales, cebollitas, tortillas, limones y salsa de molcajete</small></span><b>$580</b></div>
+<div class="m-row"><span>Molcajete<small>Para 2 personas. Arrachera, chorizo, nopales, cebollitas y queso asado</small></span><b>$280</b></div>
+</div>
+</div>
+</section>
+<section id="tambien" style="background: #F86D1B; padding: clamp(40px, 4.4vw, 64px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto">
+<h2 style="margin: 0 0 20px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(44px, 5.8vw, 84px); line-height: 1.06; text-transform: uppercase; font-size: clamp(36px, 4.4vw, 62px)">También hay</h2>
+<div class="m-fotos"><img src="img/chilaquiles.jpg" alt="Chilaquiles rojos con carne, queso y cebolla" loading="lazy"><img src="img/guacamole.jpg" alt="Guacamole en cazuela de barro con totopos" loading="lazy"></div>
+<div class="m-hot" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 clamp(24px, 4vw, 56px)">
+<div class="m-row"><span>Chilaquiles<small>Con carne</small></span><b>$70</b></div>
+<div class="m-row"><span>Orden de guacamole<small>Con totopos</small></span><b>$40</b></div>
+<div class="m-row"><span>Queso extra</span><b>$15</b></div>
+</div>
+<p style="margin: 20px 0 0; font-size: 15px">Imágenes ilustrativas. La presentación puede variar.</p>
+</div>
+</section>
+<section id="bebidas" style="padding: clamp(48px, 6vw, 88px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: clamp(32px, 6vw, 96px); align-items: center">
+<div><h2 style="margin: 0 0 20px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 700; font-size: clamp(44px, 5.8vw, 84px); line-height: 1.06; text-transform: uppercase">Bebidas</h2>
+<div class="m-row"><span>Café de olla<small>Calentado en las brasas</small></span><b>$25</b></div>
+<div class="m-row"><span>Agua de sabor</span><b>$25</b></div>
+<div class="m-row"><span>Refresco</span><b>$30</b></div>
+<div class="m-row"><span>Michelada</span><b>$80</b></div>
+<div class="m-row"><span>Clamatada</span><b>$85</b></div>
+<div class="m-row"><span>Curado de pulque<small>De tuna</small></span><b>$100</b></div>
+</div>
+<div class="m-beb"><img src="img/ia-cafe.jpg" alt="Dos jarritos de barro con café de olla junto a las brasas" loading="lazy" style="width: 100%; object-fit: cover; display: block; aspect-ratio: 4 / 5"><img src="img/curado.jpg" alt="Curados de tuna en tarros de barro" loading="lazy" style="width: 100%; object-fit: cover; display: block; aspect-ratio: 4 / 5; margin-top: 48px"></div>
+</div>
+</section>
+<section style="background: #3E5641; color: #F5E8CE; padding: clamp(48px, 5.4vw, 80px) clamp(20px, 5vw, 72px)">
+<div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<h2 style="margin: 0; flex: 1 1 300px; font-family: Oswald, 'Arial Narrow', sans-serif; font-weight: 600; font-size: clamp(34px, 4.4vw, 62px); line-height: 1.12; text-transform: uppercase; text-wrap: balance">Tú trae a los tuyos, nosotros prendemos el carbón</h2>
+<button type="button" class="b" data-apartar>Apartar mesa</button>
+</div>
+</section>
+<footer style="background: #16110D; color: #F5E8CE; padding: 32px clamp(20px, 5vw, 72px) 36px">
+<div style="max-width: 1296px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px; font-size: 16px">
+<a href="#inicio" style="font-weight: 700; padding: 11px 0; text-decoration: underline; text-underline-offset: 6px">Volver a la página principal</a>
+<span>Calle 5 de Febrero 14, Centro, C.P. 55870, Acolman</span>
+<span style="color: #D8C8A8">Precios en pesos mexicanos</span>
+</div>
+</footer>
+</div>
+<div id="telon" aria-hidden="true" hidden><canvas></canvas><img src="img/logo.svg" alt=""></div>
+<dialog id="apartar" aria-labelledby="apartar-t">
+<form id="reserva">
+<div class="d-top"><h2 id="apartar-t">Aparta tu mesa</h2><button type="button" id="cerrar" aria-label="Cerrar">×</button></div>
+<div class="d-per"><span>Personas</span><div><button type="button" id="menos" aria-label="Una persona menos">−</button><output id="personas" aria-live="polite">6</output><button type="button" id="mas" aria-label="Una persona más">+</button></div></div>
+<label>Tu nombre<input type="text" autocomplete="name" id="nombre"></label>
+<div class="d-dos"><label>Día<input type="date" id="dia"></label><label>Hora<input type="time" min="10:00" max="19:00" id="hora"></label></div>
+<p id="aviso" role="status" hidden></p>
+<label class="d-fes"><input type="checkbox" id="festejo">Es un festejo</label>
+<a id="liga" class="b" href="https://wa.me/525512986237" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+<p class="d-msg"><span id="mensaje" aria-live="polite"></span></p>
+</form>
+</dialog>
+<script src="js/pagina.js"></script>
+<script src="js/fuego.js"></script>
+<script src="js/inicio.js"></script>
+</body>
+</html>
