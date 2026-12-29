@@ -2,9 +2,11 @@
 
 Sitio del restaurante El Más Carbón, tacos de asada en Acolman, Estado de México. Lo desarrolla y mantiene **Vector Inside**.
 
+**Sitio en línea:** <https://elmascarbonacolman.com/>
+
 El sitio presenta el jardín, muestra el menú con precios y arma por WhatsApp el mensaje para apartar mesa o cotizar un evento.
 
-> **`main` es producción.** Con Hostinger conectado, todo lo que llega a `main` aparece en el dominio. Trabaja siempre en una rama.
+> **`main` es producción.** Todo lo que llega a `main` aparece en el dominio en poco tiempo. Trabaja siempre en una rama.
 
 ## Contenido
 
@@ -148,7 +150,7 @@ Revisa siempre antes de aprobar:
 
 ## 8. Conectar Hostinger por primera vez
 
-Se hace una sola vez. Lo hace quien administre Hostinger y tenga permiso de administración en la organización `VectorInside` de GitHub.
+**Ya está conectado** desde el 29 de diciembre de 2026. Esta sección sirve para repetirlo si se cambia de cuenta o de dominio. Lo hace quien administre Hostinger y tenga permiso de administración en la organización `VectorInside` de GitHub.
 
 **Antes de empezar**
 
@@ -211,7 +213,6 @@ Abre el pull request y haz merge. Hostinger publica la versión corregida.
 - [ ] Sustituir las fotos ilustrativas por las de la sesión
 - [ ] Confirmar el punto del mapa y agregar redes sociales
 - [ ] Probar la fluidez en celulares de gama media
-- [ ] Agregar al `<head>` la dirección canónica y la imagen para compartir, con el dominio definitivo
 - [ ] **Quitar `<meta name="robots" content="noindex">` de `index.html`.** Mientras exista, Google no muestra el sitio
 
 ## 12. Reglas de marca
