@@ -211,6 +211,7 @@ Abre el pull request y haz merge. Hostinger publica la versión corregida.
 - [ ] Elegir la paleta de Lealtix y quitar el selector
 - [ ] Completar precios de tragos y postres
 - [ ] Sustituir las fotos ilustrativas por las de la sesión
+- [ ] Enlazar la página de Facebook del restaurante cuando exista
 - [ ] Probar la fluidez en celulares de gama media
 - [ ] **Quitar `<meta name="robots" content="noindex">` de `index.html`.** Mientras exista, Google no muestra el sitio
 
