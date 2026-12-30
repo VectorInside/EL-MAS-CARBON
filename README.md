@@ -110,7 +110,7 @@ Tacos, molcajete, parrillada y kilo de carne también aparecen en la sección "D
 
 **El WhatsApp.** Busca `525512986237` en `index.html` y `pagina.js`, y también el número escrito con espacios.
 
-**La dirección o el mapa.** Busca `19.6358285` y `5 de Febrero` en `index.html`.
+**La dirección o el mapa.** Busca `19.6358218` y `5 de Febrero` en `index.html`.
 
 **La paleta de Lealtix.** Hoy la sección rota 8 paletas para que el cliente elija. Al decidir, deja esa paleta en el `style` de `<section id="lealtix">`, borra el bloque `#lx-sel` y el código marcado como Lealtix en `pagina.js`.
 
@@ -211,7 +211,6 @@ Abre el pull request y haz merge. Hostinger publica la versión corregida.
 - [ ] Elegir la paleta de Lealtix y quitar el selector
 - [ ] Completar precios de tragos y postres
 - [ ] Sustituir las fotos ilustrativas por las de la sesión
-- [ ] Confirmar el punto del mapa y agregar redes sociales
 - [ ] Probar la fluidez en celulares de gama media
 - [ ] **Quitar `<meta name="robots" content="noindex">` de `index.html`.** Mientras exista, Google no muestra el sitio
 
